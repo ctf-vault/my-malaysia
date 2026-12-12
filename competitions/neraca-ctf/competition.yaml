@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: neraca-ctf
+name: NERaCA CTF
+country: MY
+organizer:
+  name: rawSEC
+  website: https://www.rawsec.my/
+website: null
+description: Capture-the-flag competition series run by rawSEC as part of the Northern Region rawSEC Cybersecurity Awareness Tour (NERaCA).
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: rawSEC NERaCA 2023 announcement (UUM, 11 June 2023)
+  url: https://www.facebook.com/rawsec.my/videos/to-all-northern-cybersecurity-people-see-you-there-soonnorthern-region-rawsec-cy/794606202380593/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: UUM Today report on NERaCA 3.0 at USM
+  url: https://uumtoday.com/education/team-shawarma-army-triumphs-at-neraca-3-0-ctf-competition-x-cyres-usm/
+  type: other
+  accessed: '2026-12-12'
+notes: A distinct rawSEC regional brand, separate from the rENTAS-branded rawsec-ctf record. The 2023 edition is the first documented NERaCA event; the "3.0" numbering used in 2025 implies intermediate editions that are not yet documented.

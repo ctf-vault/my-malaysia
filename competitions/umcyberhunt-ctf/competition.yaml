@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf
+name: UMCyberHunt CTF
+country: MY
+organizer:
+  name: GDG on Campus Universiti Malaya
+  website: null
+website: null
+description: Capture-the-flag competition organised by GDG on Campus Universiti Malaya for UM undergraduates.
+metadata:
+  established_year: 2025
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: GDG on Campus UM UMCyberHunt event page
+  url: https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-umcyberhunt-capture-the-flag/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+notes: Hosted on the CTFd platform; eligibility was restricted to Universiti Malaya undergraduates. Only the 2025 edition is documented.

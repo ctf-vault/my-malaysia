@@ -5,17 +5,24 @@ candidates:
     status: needs_scope_review
     reason: >-
       The tracker lists a 2023 "Asia Pacific Cyber Attack Response Challenge"
-      at apsec2023.com, but the site is offline and no official organizer
-      statement was reachable. Malaysian-organizer scope is not established.
+      at apsec2023.com. The archived page describes a hybrid e-sport for teams
+      of three responding to simulated cyber incidents, held alongside the Asia
+      Pacific CyberSecurity Conference 2023 in Kuching, Sarawak. The legal
+      entity that ran the challenge and Malaysian-organizer scope are still not
+      established.
     next_steps:
-      - Recover the archived apsec2023.com programme or registration page.
-      - Identify the legal entity that ran the challenge.
+      - Identify the legal entity that ran the challenge and its ownership.
       - Confirm whether the event was Malaysian-organized or only hosted in Malaysia.
+      - Recover the archived programme or registration page for participant details.
     references:
       - title: APSEC 2023 cyber challenge page (archived)
         url: https://web.archive.org/web/20231210104048/https://apsec2023.com/apcyberchallenge2023/
         type: third_party_archive
         accessed: "2026-12-01"
+      - title: RE:HACK projects page (Asia Pacific Cyberattack Response Challenge 2023)
+        url: https://www.rehack.xyz/projects.html
+        type: other
+        accessed: "2026-12-12"
       - title: Malaysian CTF Tracker (source list)
         url: https://github.com/rectifyq/malaysian-ctf-tracker
         type: other
@@ -29,6 +36,8 @@ candidates:
       cyberheroes.my domain. F-Secure is not a Malaysian entity, and the role of
       Malaysian partners (for example MDEC or CyberSecurity Malaysia) in
       organizing the competition is not established, so scope is unresolved.
+      The 2021 event is reported as the "F-Secure-MDEC Cybersecurity
+      Competition 2021".
     next_steps:
       - Find an official F-Secure or Malaysian partner announcement naming the organizer.
       - Determine whether this is the same competition as Cyber Heroes or a separate series.
@@ -38,7 +47,7 @@ candidates:
         url: https://apu.edu.my/news/apu-students-championed-f-secure-it-security-competition-malaysia-2016
         type: other
         accessed: "2026-12-01"
-      - title: F-Secure/MDEC competition report (2021)
+      - title: F-Secure/MDEC competition report (BusinessToday, 2021)
         url: https://www.businesstoday.com.my/2021/10/15/uitm-wins-f-secure-mdec-cybersecurity-competition-2021/
         type: other
         accessed: "2026-12-01"
@@ -54,28 +63,35 @@ candidates:
       The 2025 event was held at BlackBerry's Centre of Cybersecurity
       Excellence in Cyberjaya. BlackBerry is a Canadian company, but RE:HACK
       states that it was asked to organise the first onsite CTF for the
-      BlackBerry CCoE Malaysia anniversary, which suggests Malaysian
-      organisation. The organiser of record is still not confirmed.
+      BlackBerry CCoE Malaysia first-year anniversary, which suggests Malaysian
+      organisation. The organiser of record is still not confirmed, and the
+      event date differs between sources (8 May 2025 in the UTAR report; 13 May
+      2025 in RE:HACK's events listing).
     next_steps:
       - Confirm with RE:HACK or BlackBerry Malaysia who was the organiser of record.
+      - Resolve the 8 May versus 13 May 2025 date discrepancy.
       - Determine whether the event runs annually and collect edition evidence.
     references:
       - title: BlackBerry CCoE Malaysia
         url: https://www.blackberry.com/en/secure-communications/ccoe
         type: official_website
         accessed: "2026-12-01"
-      - title: UTAR report on the 2025 BlackBerry CTF
+      - title: UTAR report on the 2025 BlackBerry CTF (8 May 2025)
         url: https://news.utar.edu.my/awards/2025/May/26/03/03.html
         type: other
         accessed: "2026-12-01"
-      - title: MMU report on the 2025 BlackBerry CTF (8 May 2025, 17 teams)
+      - title: MMU report on the 2025 BlackBerry CTF
         url: https://www.mmu.edu.my/2025/05/team-n3wbees-listed-in-top-10-at-blackberry-ctf-competition/
         type: other
         accessed: "2026-12-02"
-      - title: RE:HACK projects page (organiser statement)
+      - title: RE:HACK projects page (BlackBerry CTF 2025 organiser statement)
         url: https://www.rehack.xyz/projects.html
         type: official_website
-        accessed: "2026-12-02"
+        accessed: "2026-12-12"
+      - title: RE:HACK events listing (BlackBerry CCoE anniversary, 13 May 2025)
+        url: https://www.rehack.xyz/events.html
+        type: official_website
+        accessed: "2026-12-12"
 
   - name: HITB CTF 2002
     possible_id: hitb-2002
@@ -105,185 +121,25 @@ candidates:
         type: third_party_archive
         accessed: "2026-12-01"
 
-  - name: PETRONAS Inter-University CTF Challenge
-    possible_id: petronas-inter-university-ctf
-    status: needs_scope_review
-    reason: >-
-      A 2023 PETRONAS-run inter-university CTF is documented by APU as held at
-      KLCC on 9-10 October 2023 with 63-65 teams. PETRONAS is a Malaysian
-      entity, but only one edition is currently evidenced and the official
-      event name and recurrence are not confirmed from a PETRONAS source.
-    next_steps:
-      - Find a PETRONAS-hosted announcement or registration page for the 2023 event.
-      - Check whether editions exist in 2024, 2025 or 2026.
-      - Confirm the official event name used by PETRONAS.
-    references:
-      - title: APU report on PETRONAS CTF 2023
-        url: https://www.apu.edu.my/news/apu-cyber-security-teams-top-charts-petronas-ctf-2023
-        type: other
-        accessed: "2026-12-02"
-      - title: MCC news, October 2023 (PETRONAS Inter-University CTF)
-        url: https://cybercamp.my/news/2023/october
-        type: other
-        accessed: "2026-12-02"
-
-  - name: PwC Hack A Day CTF
-    possible_id: pwc-hack-a-day-ctf
-    status: needs_scope_review
-    reason: >-
-      PwC Malaysia ran a "Hack A Day" CTF in 2023 (7 November, themed Securing
-      AI) and a second edition in 2024 (11 November at APU), supported by
-      CyberSecurity Malaysia in 2023 and NACSA in 2024. It is part of a
-      multi-country PwC programme, so it is unclear how the archive should
-      treat a locally organised national leg of a regional corporate series.
-    next_steps:
-      - Decide whether local legs of multi-country corporate programmes are in scope.
-      - Confirm whether a 2025 edition was held.
-      - Capture the official Malaysian event name and edition dates.
-    references:
-      - title: PwC Malaysia 2023 Hack A Day event highlights
-        url: https://www.pwc.com/my/en/events/2023/hack-a-day/event-highlights.html
-        type: official_website
-        accessed: "2026-12-02"
-      - title: PwC Malaysia 2024 CTF press release
-        url: https://www.pwc.com/my/en/media/press-releases/2024/20241111-pwc-malaysia-capture-the-flag-competition.html
-        type: official_website
-        accessed: "2026-12-02"
-      - title: PwC Malaysia first Hack A Day CTF post (organiser-side)
-        url: https://www.linkedin.com/posts/tanvinder_exciting-times-at-pwc-malaysia-as-we-hosted-activity-7127898799728979968-Inzf
-        type: organizer_announcement
-        accessed: "2026-12-02"
-
-  - name: Malaysia Capture the Flag Cybersecurity Competition
-    possible_id: malaysia-capture-the-flag-competition
-    status: needs_scope_review
-    reason: >-
-      A Malaysia Day 2025 CTF was organized by NACSA with MCMC and the
-      Ministry of Communications, implemented by First Experts Sdn Bhd, held
-      online on 9-15 September 2025 with an awards ceremony on 2 October 2025.
-      Only the 2025 edition is evidenced and the official recurring name is
-      not confirmed.
-    next_steps:
-      - Find the NACSA or MCMC official announcement for the 2025 event.
-      - Determine whether a 2026 edition is planned or held.
-      - Confirm the permanent official event name.
-    references:
-      - title: First Experts CTF programme page
-        url: https://firstexperts.net/capture-the-flag/
-        type: organizer_announcement
-        accessed: "2026-12-02"
-      - title: First Experts special projects (NACSA Malaysia Day CTF)
-        url: https://firstexperts.net/special-projects/
-        type: organizer_announcement
-        accessed: "2026-12-02"
-
-  - name: NERaCA CTF
-    possible_id: neraca-ctf
-    status: needs_scope_review
-    reason: >-
-      NERaCA is rawSEC's northern-region CTF brand, with a 2023 edition at
-      Universiti Utara Malaysia (11 June 2023) and NERaCA 3.0 at Universiti
-      Sains Malaysia on 27 October 2025. It is a distinct rawSEC brand from the
-      archived rENTAS-based rawsec-ctf record; the archive must decide whether
-      to model rawSEC brands as one competition or several.
-    next_steps:
-      - Decide the rawSEC modelling question (one parent competition vs separate brands).
-      - Find edition evidence for NERaCA 2.0.
-      - Confirm the expansion of the NERaCA acronym and host-university roles.
-    references:
-      - title: UUM Today report on NERaCA 3.0 at USM
-        url: https://uumtoday.com/education/team-shawarma-army-triumphs-at-neraca-3-0-ctf-competition-x-cyres-usm/
-        type: other
-        accessed: "2026-12-02"
-      - title: rawSEC NERaCA 2023 announcement (UUM, 11 June 2023)
-        url: https://www.facebook.com/rawsec.my/videos/to-all-northern-cybersecurity-people-see-you-there-soonnorthern-region-rawsec-cy/794606202380593/
-        type: organizer_announcement
-        accessed: "2026-12-02"
-      - title: rawSEC NERaCA 3.0 announcement
-        url: https://www.linkedin.com/posts/rawsec-my_neraca-30-ctf-competition-x-cyres-usm-is-activity-7379551443202183169-7rgE
-        type: organizer_announcement
-        accessed: "2026-12-02"
-
-  - name: BERAMBEH CTF
-    possible_id: berambeh-ctf
-    status: needs_scope_review
-    reason: >-
-      BERAMBEH is rawSEC's Borneo-region CTF brand. A 2024 edition was held in
-      Kuching on 30 October 2024, with the final at the Borneo Cultures Museum.
-      Curtin Malaysia reported the event. Only one edition is evidenced and the
-      relation to the archived rawsec-ctf record needs a modelling decision.
-    next_steps:
-      - Check for BERAMBEH editions in other years.
-      - Confirm the host venue and co-organiser for 2024.
-      - Decide the rawSEC modelling question.
-    references:
-      - title: Curtin Malaysia report on BERAMBEH CTF 2024
-        url: https://news.curtin.edu.my/news/curtin-malaysia-cybersecurity-students-dominate-berambeh-capture-the-flag-ctf-2024/
-        type: other
-        accessed: "2026-12-02"
-      - title: rawSEC BERAMBEH CTF 2024 registration announcement
-        url: https://www.linkedin.com/posts/rawsec-my_berambeh-ctf-registration-is-now-open-activity-7247826032639049728-j0SI
-        type: organizer_announcement
-        accessed: "2026-12-02"
-
   - name: rAKSASA CTF
     possible_id: raksasa-ctf
     status: needs_scope_review
     reason: >-
       rAKSASA is rawSEC's southern-region CTF brand, run with UiTM Jasin in
-      October 2023. Evidence is currently limited to rawSEC's own social posts
-      and video, and only one edition is known.
+      2023. The registration post is only dated by LinkedIn's relative age
+      ("3y") and does not state the event date or venue, so the only edition is
+      not firmly dated.
     next_steps:
       - Find a UiTM or participant report confirming dates and venue.
       - Check for rAKSASA editions in other years.
-      - Decide the rawSEC modelling question.
+      - Decide the rawSEC regional-brand modelling question.
     references:
-      - title: rawSEC rAKSASA announcement
+      - title: rawSEC rAKSASA registration post
         url: https://www.linkedin.com/posts/rawsec-my_road-to-raksasa-are-you-ready-to-roaarr-activity-7114524944549507072-mdzc
         type: organizer_announcement
-        accessed: "2026-12-02"
+        accessed: "2026-12-12"
       - title: rawSEC rAKSASA video
         url: https://www.youtube.com/watch?v=pxI5IAll7Nk
-        type: organizer_announcement
-        accessed: "2026-12-02"
-
-  - name: CyberNexus (CYNX) CTF
-    possible_id: cybernexus-ctf
-    status: needs_scope_review
-    reason: >-
-      CyberNexus, an APU student cybersecurity community, ran a CTF on 28
-      August 2025 with 60 teams and 240 participants, and announced a second
-      edition around December 2025. The organiser is a student community rather
-      than the university itself, so in-scope status depends on archive policy
-      for student-club events.
-    next_steps:
-      - Confirm whether the organiser of record is CyberNexus or APU.
-      - Collect exact dates and results for the second edition.
-      - Determine whether the event is open to non-APU students.
-    references:
-      - title: APU report on the CyberNexus CTF
-        url: https://apu.edu.my/news/apu-cybersecurity-students-power-innovative-ctf-competition-through-cybernexus
-        type: other
-        accessed: "2026-12-02"
-      - title: CyberNexus second CTF announcement (Instagram)
-        url: https://www.instagram.com/p/DSjjlHFkzXz/
-        type: organizer_announcement
-        accessed: "2026-12-02"
-
-  - name: UMCyberHunt CTF
-    possible_id: umcyberhunt-ctf
-    status: needs_scope_review
-    reason: >-
-      GDG on Campus Universiti Malaya ran UMCyberHunt, a CTF on 21-22 April
-      2025 restricted to UM undergraduates. The organiser is a student club,
-      and the event appears to be an introductory campus competition.
-    next_steps:
-      - Confirm whether the event had a second edition.
-      - Determine whether the organiser of record is the GDG chapter or UM.
-      - Decide whether campus-restricted student-club CTFs are in scope.
-    references:
-      - title: GDG on Campus UM UMCyberHunt event page
-        url: https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-umcyberhunt-capture-the-flag/
         type: organizer_announcement
         accessed: "2026-12-02"
 
@@ -291,23 +147,24 @@ candidates:
     possible_id: usim-ctf
     status: needs_scope_review
     reason: >-
-      A CTF is run as part of USIM's AturKreatif programme, with a 2024 edition
-      and a 2026 edition announced for 17 May 2026 at the USIM Library Seminar
-      Room. Details come mainly from social posts and MCC news, and the
-      organiser of record is not yet confirmed.
+      A CTF is run as part of USIM's AturKreatif programme, an annual event
+      organised by Computer Science students majoring in Information Security &
+      Assurance (ISA), FST, USIM. The 2024 CTF was held on 11 May 2024. A 2026
+      edition is announced for 17 May 2026, but the official USIM source has not
+      been located.
     next_steps:
       - Find a USIM faculty or AturKreatif official page for the CTF.
-      - Confirm the 2024 edition date and the official event name.
-      - Determine whether the CTF is open outside USIM.
+      - Confirm the official event name and whether the CTF is open outside USIM.
+      - Verify the 2026 edition details from a primary source.
     references:
-      - title: AturKreatif USIM CTF 2026 announcement
+      - title: AturKreatif USIM CTF 2026 announcement (Instagram)
         url: https://www.instagram.com/p/DYMUWd1uafT/
         type: organizer_announcement
         accessed: "2026-12-02"
-      - title: MCC news, May 2024 (USIM CTF)
+      - title: MCC news, May 2024 (AturKreatif CTF, 11 May 2024)
         url: https://cybercamp.my/news/2024/may.html
         type: other
-        accessed: "2026-12-02"
+        accessed: "2026-12-12"
 
   - name: IIUM Internal CTF
     possible_id: iium-internal-ctf
@@ -331,18 +188,19 @@ candidates:
     possible_id: mmu-nexagate-ctf
     status: needs_scope_review
     reason: >-
-      MMU hosted a CTF at the EDC Innolab, Cyberjaya campus in June 2024,
-      powered by Nexagate. The organiser split between MMU and Nexagate and the
-      official event name are not confirmed, and only one edition is known.
+      MMU hosted a hybrid CTF at the EDC Innolab, Cyberjaya campus on 15 June
+      2024 for about 250 FIST and FCI students, powered by Nexagate with support
+      from the Career Connect team. The event has no distinct official brand
+      name in the MMU report, and only one edition is known.
     next_steps:
-      - Read the MMU report for the official event name and date.
+      - Find an official event name or a Nexagate announcement.
       - Determine the organiser of record (MMU FCI/FIST vs Nexagate).
       - Check for further editions.
     references:
-      - title: MMU report on the 2024 CTF with Nexagate
+      - title: MMU report on the 2024 CTF with Nexagate (15 June 2024)
         url: https://www.mmu.edu.my/2024/06/ctf-challenge-empowers-students-in-cybersecurity/
         type: other
-        accessed: "2026-12-02"
+        accessed: "2026-12-12"
 
   - name: Tenable CTF Malaysia
     possible_id: tenable-ctf-malaysia
@@ -368,9 +226,9 @@ candidates:
     reason: >-
       NACSA runs My Cyber Hero as a national school programme with Micro
       Concept Tech as co-organiser, BlackBerry as sole sponsor, and KPM and
-      MDEC support. NACSA describes workshops, an objective quiz and a "Defend
-      Your Fort" simulation rather than a capture-the-flag competition, so it
-      may not be a CTF record at all.
+      MDEC support. The 2026 programme describes online workshops, a quiz and a
+      "Defend Your Fort" simulation rather than a capture-the-flag competition,
+      so it may not be a CTF record at all.
     next_steps:
       - Confirm from official NACSA material whether CTF challenges are part of the programme.
       - Determine the first edition year and 2026 edition details.
@@ -379,4 +237,4 @@ candidates:
       - title: NACSA My Cyber Hero page
         url: https://www.nacsa.gov.my/my-cyberHero.php
         type: official_website
-        accessed: "2026-12-02"
+        accessed: "2026-12-12"

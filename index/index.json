@@ -102,6 +102,28 @@
       "editions": [
         {
           "divisions": [],
+          "name": "BERAMBEH CTF 2024",
+          "path": "competitions/berambeh-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/berambeh-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "berambeh-ctf",
+      "name": "BERAMBEH CTF",
+      "path": "competitions/berambeh-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
           "name": "Curtin Malaysia CTF Hackathon 2023",
           "path": "competitions/curtin-malaysia-ctf/2023",
           "rounds": [],
@@ -181,6 +203,28 @@
       "id": "cyberhunt",
       "name": "The Amazing CyberHunt",
       "path": "competitions/cyberhunt"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CyberNexus CTF 2025",
+          "path": "competitions/cybernexus-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/cybernexus-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "cybernexus-ctf",
+      "name": "CyberNexus CTF",
+      "path": "competitions/cybernexus-ctf"
     },
     {
       "editions": [
@@ -599,6 +643,28 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Malaysia Day 2025 Capture the Flag Cybersecurity Competition",
+          "path": "competitions/malaysia-day-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/malaysia-day-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "malaysia-day-ctf",
+      "name": "Malaysia Day Capture the Flag Cybersecurity Competition",
+      "path": "competitions/malaysia-day-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
           "name": "INFOSEC 2002 CTF",
           "path": "competitions/mncc-infosec/2002",
           "rounds": [],
@@ -608,6 +674,43 @@
       "id": "mncc-infosec",
       "name": "INFOSEC",
       "path": "competitions/mncc-infosec"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "NERaCA 2023",
+          "path": "competitions/neraca-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/neraca-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "NERaCA 3.0 CTF Competition x CYRES USM",
+          "path": "competitions/neraca-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/neraca-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "neraca-ctf",
+      "name": "NERaCA CTF",
+      "path": "competitions/neraca-ctf"
     },
     {
       "editions": [
@@ -643,6 +746,65 @@
       "id": "nexsec",
       "name": "NEXSEC",
       "path": "competitions/nexsec"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "PETRONAS Inter-University Capture the Flag Challenge 2023",
+          "path": "competitions/petronas-inter-university-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/petronas-inter-university-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "petronas-inter-university-ctf",
+      "name": "PETRONAS Inter-University CTF Challenge",
+      "path": "competitions/petronas-inter-university-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Hack A Day 2023",
+          "path": "competitions/pwc-hack-a-day/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwc-hack-a-day/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Hack A Day 2024",
+          "path": "competitions/pwc-hack-a-day/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwc-hack-a-day/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "pwc-hack-a-day",
+      "name": "PwC Malaysia Hack A Day",
+      "path": "competitions/pwc-hack-a-day"
     },
     {
       "editions": [
@@ -790,6 +952,28 @@
       "id": "umcs-ctf",
       "name": "UMCS CTF",
       "path": "competitions/umcs-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "UMCyberHunt CTF 2025",
+          "path": "competitions/umcyberhunt-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/umcyberhunt-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "umcyberhunt-ctf",
+      "name": "UMCyberHunt CTF",
+      "path": "competitions/umcyberhunt-ctf"
     },
     {
       "editions": [

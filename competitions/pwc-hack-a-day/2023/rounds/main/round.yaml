@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: pwc-hack-a-day
+edition_year: 2023
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: CTF held at the PwC Malaysia Kuala Lumpur office, run concurrently across PwC Asia Pacific territories.
+dates:
+  start: '2023-11-07'
+  end: '2023-11-07'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: PwC Malaysia Hack A Day 2023 event highlights
+  url: https://www.pwc.com/my/en/events/2023/hack-a-day/event-highlights.html
+  type: official_website
+  accessed: '2026-12-12'
+verification: verified
+notes: Ten teams of four competed in the Malaysian leg; the competition also ran concurrently in Hong Kong, Macau, Indonesia and Vietnam.

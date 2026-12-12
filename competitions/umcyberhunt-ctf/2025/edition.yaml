@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025
+competition_id: umcyberhunt-ctf
+year: 2025
+name: UMCyberHunt CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-04-21'
+  end: '2025-04-22'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: GDG on Campus UM UMCyberHunt event page
+  url: https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-umcyberhunt-capture-the-flag/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Ran from 21 April 2025 (9:00 a.m.) to 22 April 2025 (11:59 p.m.) on the CTFd platform. Eligibility was restricted to Universiti Malaya undergraduates.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: berambeh-ctf-2024
+competition_id: berambeh-ctf
+year: 2024
+name: BERAMBEH CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-10-30'
+  end: '2024-10-30'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: rawSEC BERAMBEH CTF 2024 registration announcement
+  url: https://www.linkedin.com/posts/rawsec-my_berambeh-ctf-registration-is-now-open-activity-7247826032639049728-j0SI
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: Curtin Malaysia report on BERAMBEH CTF 2024
+  url: https://news.curtin.edu.my/news/curtin-malaysia-cybersecurity-students-dominate-berambeh-capture-the-flag-ctf-2024/
+  type: other
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Held at the Borneo Cultures Museum in Kuching on 30 October 2024. Open to Malaysian students at IPTA/IPTS institutions in Sabah and Sarawak; registration closed on 20 October 2024 and the top ten teams advanced to a Grand CTF Finals.

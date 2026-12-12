@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: cybernexus-ctf
+name: CyberNexus CTF
+country: MY
+organizer:
+  name: CyberNexus (CYNX)
+  website: null
+website: null
+description: Student-led capture-the-flag competition organised by CyberNexus, an APU cybersecurity student community.
+metadata:
+  established_year: 2025
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: APU report on the CyberNexus CTF 2025
+  url: https://apu.edu.my/news/apu-cybersecurity-students-power-innovative-ctf-competition-through-cybernexus
+  type: other
+  accessed: '2026-12-12'
+notes: The event was created, hosted and managed by APU Year-2 and Year-3 Cybersecurity students under the CyberNexus community, with Cytron Technologies as sponsor. Only the 2025 edition is documented here; an unverified 2026 second-edition announcement was seen on Instagram (https://www.instagram.com/p/DSjjlHFkzXz/).

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: pwc-hack-a-day-2023
+competition_id: pwc-hack-a-day
+year: 2023
+name: Hack A Day 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-11-07'
+  end: '2023-11-07'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: PwC Malaysia Hack A Day 2023 event highlights
+  url: https://www.pwc.com/my/en/events/2023/hack-a-day/event-highlights.html
+  type: official_website
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Inaugural CTF, held at the PwC Malaysia Kuala Lumpur office on 7 November 2023 with the theme "Securing AI" and supported by CyberSecurity Malaysia. Ten teams of four competed in the Malaysian leg; the competition ran concurrently across PwC Asia Pacific territories with over 300 participants.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: neraca-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: NERaCA 3.0 CTF Competition x CYRES USM at the School of Computer Sciences, USM.
+dates:
+  start: '2025-11-02'
+  end: '2025-11-02'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: UUM Today report on NERaCA 3.0 at USM
+  url: https://uumtoday.com/education/team-shawarma-army-triumphs-at-neraca-3-0-ctf-competition-x-cyres-usm/
+  type: other
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Held from 9:00 a.m. to 4:00 p.m. on 2 November 2025.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: petronas-inter-university-ctf-2023
+competition_id: petronas-inter-university-ctf
+year: 2023
+name: PETRONAS Inter-University Capture the Flag Challenge 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-10-09'
+  end: '2023-10-10'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: APU report on PETRONAS CTF 2023
+  url: https://www.apu.edu.my/news/apu-cyber-security-teams-top-charts-petronas-ctf-2023
+  type: other
+  accessed: '2026-12-12'
+- title: MCC news, October 2023 (PETRONAS Inter-University CTF)
+  url: https://cybercamp.my/news/2023/october
+  type: other
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Held at the Kuala Lumpur Convention Centre (KLCC) on 9-10 October 2023, with the grand final on 10 October. APU fielded 12 teams, six of which reached the grand final; the total number of participating teams is not stated.

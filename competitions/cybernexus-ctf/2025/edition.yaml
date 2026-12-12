@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: cybernexus-ctf-2025
+competition_id: cybernexus-ctf
+year: 2025
+name: CyberNexus CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-08-28'
+  end: '2025-08-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: APU report on the CyberNexus CTF 2025
+  url: https://apu.edu.my/news/apu-cybersecurity-students-power-innovative-ctf-competition-through-cybernexus
+  type: other
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Hybrid event held on 28 August 2025 with more than 240 participants forming 60 teams; over 100 competed physically at APU and the rest joined online. Students from other universities also took part. Cytron Technologies sponsored the event.

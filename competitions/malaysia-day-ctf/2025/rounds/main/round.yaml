@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: malaysia-day-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: null
+description: National Malaysia Day cybersecurity CTF competition.
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: First Experts CTF programme page
+  url: https://firstexperts.net/capture-the-flag/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+verification: corroborated
+notes: The exact competition window and delivery mode are not stated on the reviewed organiser pages; the prize-giving ceremony was held on 2 October 2025.

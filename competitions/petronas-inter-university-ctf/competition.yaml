@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: petronas-inter-university-ctf
+name: PETRONAS Inter-University CTF Challenge
+country: MY
+organizer:
+  name: PETRONAS
+  website: https://www.petronas.com/
+website: null
+description: Inter-university capture-the-flag challenge organised by PETRONAS during Global Cyber Security Month.
+metadata:
+  established_year: 2023
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: APU report on PETRONAS CTF 2023
+  url: https://www.apu.edu.my/news/apu-cyber-security-teams-top-charts-petronas-ctf-2023
+  type: other
+  accessed: '2026-12-12'
+- title: MCC news, October 2023 (PETRONAS Inter-University CTF)
+  url: https://cybercamp.my/news/2023/october
+  type: other
+  accessed: '2026-12-12'
+notes: Only the 2023 edition is evidenced; recurrence is not established. PETRONAS is identified as the organiser from the event name and from the MCC report stating that PETRONAS organised the competition.

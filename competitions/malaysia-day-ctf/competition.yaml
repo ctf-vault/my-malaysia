@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: malaysia-day-ctf
+name: Malaysia Day Capture the Flag Cybersecurity Competition
+country: MY
+organizer:
+  name: First Experts Sdn Bhd
+  website: https://firstexperts.net/
+website: null
+description: National capture-the-flag cybersecurity competition held in conjunction with Malaysia Day, organised by First Experts in strategic partnership with NACSA, MCMC and the Ministry of Communications.
+metadata:
+  established_year: 2025
+  recurring: null
+  formats: []
+status: unknown
+verification: corroborated
+references:
+- title: First Experts CTF programme page
+  url: https://firstexperts.net/capture-the-flag/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: First Experts special projects (2025 CTF prize-giving)
+  url: https://firstexperts.net/special-projects/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+notes: First Experts Sdn Bhd implemented the competition in strategic partnership with NACSA, MCMC and the Ministry of Communications. The organiser page describes participants aged 18-25 from across Malaysia. The exact competition window is not stated on the reviewed organiser pages; the prize-giving ceremony was held on 2 October 2025. Only the 2025 edition is documented here.

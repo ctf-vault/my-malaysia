@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: pwc-hack-a-day
+name: PwC Malaysia Hack A Day
+country: MY
+organizer:
+  name: PwC Malaysia
+  website: https://www.pwc.com/my/
+website: null
+description: Capture-the-flag competition organised by PwC Malaysia and run concurrently with other PwC territories in Asia Pacific.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: PwC Malaysia Hack A Day 2023 event highlights
+  url: https://www.pwc.com/my/en/events/2023/hack-a-day/event-highlights.html
+  type: official_website
+  accessed: '2026-12-12'
+- title: PwC Malaysia 2024 CTF press release
+  url: https://www.pwc.com/my/en/media/press-releases/2024/20241111-pwc-malaysia-capture-the-flag-competition.html
+  type: official_website
+  accessed: '2026-12-12'
+notes: The Malaysian leg runs concurrently with other PwC Asia Pacific territories. The 2023 edition was supported by CyberSecurity Malaysia; the 2024 edition by NACSA and CyberSecurity Malaysia. Only the 2023 and 2024 editions are documented here.

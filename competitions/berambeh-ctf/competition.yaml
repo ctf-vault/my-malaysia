@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: berambeh-ctf
+name: BERAMBEH CTF
+country: MY
+organizer:
+  name: rawSEC
+  website: https://www.rawsec.my/
+website: null
+description: Borneo-region capture-the-flag competition organised by rawSEC.
+metadata:
+  established_year: 2024
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: rawSEC BERAMBEH CTF 2024 registration announcement
+  url: https://www.linkedin.com/posts/rawsec-my_berambeh-ctf-registration-is-now-open-activity-7247826032639049728-j0SI
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: Curtin Malaysia report on BERAMBEH CTF 2024
+  url: https://news.curtin.edu.my/news/curtin-malaysia-cybersecurity-students-dominate-berambeh-capture-the-flag-ctf-2024/
+  type: other
+  accessed: '2026-12-12'
+notes: A distinct rawSEC regional brand, separate from the rENTAS-branded rawsec-ctf record. Open to Malaysian students at IPTA/IPTS institutions in Sabah and Sarawak; the top ten teams advanced to a Grand CTF Finals. Only the 2024 edition is documented here.

@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: neraca-ctf-2023
+competition_id: neraca-ctf
+year: 2023
+name: NERaCA 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-06-11'
+  end: '2023-06-11'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: rawSEC NERaCA 2023 announcement (UUM, 11 June 2023)
+  url: https://www.facebook.com/rawsec.my/videos/to-all-northern-cybersecurity-people-see-you-there-soonnorthern-region-rawsec-cy/794606202380593/
+  type: organizer_announcement
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Held at Universiti Utara Malaysia (UUM) on 11 June 2023 as the Northern Region rawSEC Cybersecurity Awareness Tour (NErACA). The programme included a CTF, a forum and keynote sessions.
