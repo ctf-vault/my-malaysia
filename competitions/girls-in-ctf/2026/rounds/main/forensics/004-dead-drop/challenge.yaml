@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-forensics-004
+name: Dead Drop
+slug: 004-dead-drop
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensic
+description: 'The crew thought they had found an easy mark.
+  A forged corporate security notice was slipped into a finance employee’s inbox, and shortly afterward the workstation began making suspicious outbound connections.
+  Investigators managed to preserve the original email before the trail went cold.
+  Follow the digital breadcrumbs, uncover what the payload was really after, and identify the document tied to the attempted heist.'
+
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Forensic/Dead Drop
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream description ends with a flag-format line and a flag; neither is reproduced in the metadata.

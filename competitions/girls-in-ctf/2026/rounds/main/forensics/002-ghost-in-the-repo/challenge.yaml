@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-forensics-002
+name: Ghost in the Repo
+slug: 002-ghost-in-the-repo
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensic
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Forensic/Ghost in the Repo
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The challenge directory contains Part 1, Part 2 and Part 3 subdirectories.

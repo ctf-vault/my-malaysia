@@ -1,0 +1,56 @@
+schema_version: '1.0'
+id: girls-in-ctf-2025-main-web-008
+name: Vibe Coded Web Application
+slug: 008-vibe-coded-web-application
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: 'I have mastered my web development skills through the free course that taught me to vibe-code.
+  There should be no vulnerability, right?'
+
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors:
+- name: yappare
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: web/Vibe Coded Web Application
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream README is an author writeup rather than a challenge description, so no description is recorded.

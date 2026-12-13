@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: i-hack-2022-qualification-pwn-002
+name: pwn2
+slug: 002-pwn2
+original_name: null
+competition_id: i-hack
+edition_year: 2022
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/netbytesec/UiTM-iHack2022-Qualification
+  commit: f0fa0ffb8743ffd889f6797eacdb8ffc966f7024
+  original_path: Pwn/pwn2
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

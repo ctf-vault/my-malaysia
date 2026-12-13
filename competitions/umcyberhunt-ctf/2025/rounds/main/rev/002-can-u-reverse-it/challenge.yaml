@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025-main-rev-002
+name: Can U Reverse It
+slug: 002-can-u-reverse-it
+original_name: null
+competition_id: umcyberhunt-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: rev
+original_category: Reverse Engineering
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+  original_path: reverse-Can_U_Reverse_It
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream directory has only an author writeup and no challenge metadata or stated name; the name is taken from the directory label.

@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-forensics-001
+name: Certified Fish
+slug: 001-certified-fish
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensic
+description: A full-chain forensic challenge covering initial access, privilege escalation and lateral movement, domain compromise, and persistence.
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Forensic/Certified Fish
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The certified-fish.zip artifact (~356MB) is not included upstream because it exceeds GitHub's per-file limit; see ARTIFACT_NOT_INCLUDED.md in original/.

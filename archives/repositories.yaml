@@ -42,3 +42,583 @@ repositories:
       Third-party index used to seed competition and edition discovery. It is
       not a challenge repository and does not establish redistribution rights
       for any linked material.
+  - schema_version: "1.0"
+    id: wargamesmy-2018
+    name: Wargames.MY 2018 challenge repository
+    source:
+      type: github
+      url: https://github.com/WargamesMY/2018
+      owner: WargamesMY
+      repository: '2018'
+      branch: master
+      commit: 83169c0171793da3bf744c0ab87cad499862f7dc
+      path: null
+    competition_id: wargames-my
+    edition_year: 2018
+    round_id: main
+    maintainer:
+      type: organization
+      name: Wargames.MY
+      url: https://github.com/WargamesMY
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 15
+    categories:
+    - crypto
+    - forensics
+    - misc
+    - network
+    - pwn
+    - rev
+    - stego
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: Wargames.MY 2018 challenge repository
+      url: https://github.com/WargamesMY/2018
+      type: other
+      accessed: '2026-12-13'
+    notes: Official Wargames.MY organisation repository for the 2018 edition. Contains the challenge tree plus bundled participant writeups. No licence file; redistribution status unknown.
+  - schema_version: "1.0"
+    id: wargamesmy-2019
+    name: Wargames.MY 2019 repository
+    source:
+      type: github
+      url: https://github.com/WargamesMY/2019
+      owner: WargamesMY
+      repository: '2019'
+      branch: master
+      commit: 3859227df225ec877d2388e18c101c634f8b5c29
+      path: null
+    competition_id: wargames-my
+    edition_year: 2019
+    round_id: main
+    maintainer:
+      type: organization
+      name: Wargames.MY
+      url: https://github.com/WargamesMY
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 2
+    categories:
+    - rev
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: Wargames.MY 2019 repository
+      url: https://github.com/WargamesMY/2019
+      type: other
+      accessed: '2026-12-13'
+    notes: Official Wargames.MY repository. Publishes only two challenge source trees for 2019, so the release is partial. Bundled participant writeups were not imported.
+  - schema_version: "1.0"
+    id: wargamesmy-2020
+    name: Wargames.MY 2020 repository
+    source:
+      type: github
+      url: https://github.com/WargamesMY/2020
+      owner: WargamesMY
+      repository: '2020'
+      branch: main
+      commit: e0e775fe655535209d5e98ac52237a16ab3e2fe2
+      path: null
+    competition_id: wargames-my
+    edition_year: 2020
+    round_id: main
+    maintainer:
+      type: organization
+      name: Wargames.MY
+      url: https://github.com/WargamesMY
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 1
+    categories:
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: Wargames.MY 2020 repository
+      url: https://github.com/WargamesMY/2020
+      type: other
+      accessed: '2026-12-13'
+    notes: Official Wargames.MY repository. Publishes a single challenge source tree for 2020, so the release is partial.
+  - schema_version: "1.0"
+    id: wargamesmy-2021
+    name: Wargames.MY 2021 repository
+    source:
+      type: github
+      url: https://github.com/WargamesMY/2021
+      owner: WargamesMY
+      repository: '2021'
+      branch: main
+      commit: 0f2c9c80b1599dfdcba0e69af662375aac54d580
+      path: null
+    competition_id: wargames-my
+    edition_year: 2021
+    round_id: main
+    maintainer:
+      type: organization
+      name: Wargames.MY
+      url: https://github.com/WargamesMY
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 1
+    categories:
+    - misc
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: Wargames.MY 2021 repository
+      url: https://github.com/WargamesMY/2021
+      type: other
+      accessed: '2026-12-13'
+    notes: Official Wargames.MY repository. Publishes one challenge source artifact for 2021, so the release is partial.
+  - schema_version: "1.0"
+    id: rehackxyz-reun10n
+    name: RE:UN10N CTF 2025 challenge release
+    source:
+      type: github
+      url: https://github.com/rehackxyz/REUN10N
+      owner: rehackxyz
+      repository: REUN10N
+      branch: main
+      commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+      path: null
+    competition_id: reun10n-ctf
+    edition_year: 2025
+    round_id: main
+    maintainer:
+      type: organization
+      name: RE:UN10N
+      url: https://github.com/rehackxyz
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    - event_site
+    challenge_count: 21
+    categories:
+    - crypto
+    - forensics
+    - misc
+    - osint
+    - pwn
+    - rev
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: RE:UN10N CTF 2025 challenge release
+      url: https://github.com/rehackxyz/REUN10N
+      type: other
+      accessed: '2026-12-13'
+    notes: Organizer-side repository. The event challenges live under 'REUN10N CTF 2025/'; the rest of the repository is unrelated writeups and event pages and was not imported.
+  - schema_version: "1.0"
+    id: rehackxyz-girlsinctf
+    name: Girls in CTF challenge archives
+    source:
+      type: github
+      url: https://github.com/rehackxyz/GirlsInCTF
+      owner: rehackxyz
+      repository: GirlsInCTF
+      branch: main
+      commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+      path: null
+    competition_id: girls-in-ctf
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: organization
+      name: RE:UN10N
+      url: https://github.com/rehackxyz
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 56
+    categories:
+    - ai
+    - crypto
+    - forensics
+    - misc
+    - mobile
+    - osint
+    - pwn
+    - rev
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: Girls in CTF challenge archives
+      url: https://github.com/rehackxyz/GirlsInCTF
+      type: other
+      accessed: '2026-12-13'
+    notes: Repository root is the 2025 challenge archive and 2026/ is the 2026 archive (56 challenges across the two editions). The 2026 README calls itself the official challenge archive; the 2025 README names RE:UN10N challenge creators without using the word official.
+  - schema_version: "1.0"
+    id: gddocum-cyberhuntctf-2025
+    name: UMCyberHunt CTF 2025 official archive
+    source:
+      type: github
+      url: https://github.com/GDGoCUM/CyberhuntCTF_2025
+      owner: GDGoCUM
+      repository: CyberhuntCTF_2025
+      branch: main
+      commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+      path: null
+    competition_id: umcyberhunt-ctf
+    edition_year: 2025
+    round_id: main
+    maintainer:
+      type: organization
+      name: GDG on Campus Universiti Malaya
+      url: https://github.com/GDGoCUM
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 16
+    categories:
+    - crypto
+    - forensics
+    - rev
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: UMCyberHunt CTF 2025 official archive
+      url: https://github.com/GDGoCUM/CyberhuntCTF_2025
+      type: other
+      accessed: '2026-12-13'
+    notes: Organizer account. README describes the repository as the official challenge archive, with per-challenge CTFd metadata, dist files and author solutions.
+  - schema_version: "1.0"
+    id: umcybersec-umcs-preliminary
+    name: UMCS CTF 2025 preliminary challenges
+    source:
+      type: github
+      url: https://github.com/umcybersec/umcs_preliminary
+      owner: umcybersec
+      repository: umcs_preliminary
+      branch: main
+      commit: 7d05a42a442a8c9455a03657ecab864a44dcb3e3
+      path: null
+    competition_id: umcs-ctf
+    edition_year: 2025
+    round_id: preliminary
+    maintainer:
+      type: organization
+      name: umcybersec
+      url: https://github.com/umcybersec
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    challenge_count: 4
+    categories:
+    - pwn
+    - stego
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: UMCS CTF 2025 preliminary challenges
+      url: https://github.com/umcybersec/umcs_preliminary
+      type: other
+      accessed: '2026-12-13'
+    notes: Official umcybersec account. Repository contains the preliminary-round challenges only.
+  - schema_version: "1.0"
+    id: netbytesec-uitm-ihack2022-qualification
+    name: iHack 2022 qualification attachments
+    source:
+      type: github
+      url: https://github.com/netbytesec/UiTM-iHack2022-Qualification
+      owner: netbytesec
+      repository: UiTM-iHack2022-Qualification
+      branch: main
+      commit: f0fa0ffb8743ffd889f6797eacdb8ffc966f7024
+      path: null
+    competition_id: i-hack
+    edition_year: 2022
+    round_id: qualification
+    maintainer:
+      type: organization
+      name: Netbytesec
+      url: https://github.com/netbytesec
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 36
+    categories:
+    - crypto
+    - forensics
+    - misc
+    - pwn
+    - rev
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: iHack 2022 qualification attachments
+      url: https://github.com/netbytesec/UiTM-iHack2022-Qualification
+      type: other
+      accessed: '2026-12-13'
+    notes: README states the repository contains the binaries/attachments for all iHack 2022 challenges, with brief solutions. netbytesec was a supporting organisation for the event; release authority should be confirmed with the UiTM organizers.
+  - schema_version: "1.0"
+    id: wowiee3-sunwayctf-challs
+    name: SunCTF 2024 challenges and solutions
+    source:
+      type: github
+      url: https://github.com/Wowiee3/SunwayCTF-challs
+      owner: Wowiee3
+      repository: SunwayCTF-challs
+      branch: main
+      commit: b2f51e36d2ad57480ee46929707b246adb4f4061
+      path: null
+    competition_id: sunctf
+    edition_year: 2024
+    round_id: main
+    maintainer:
+      type: person
+      name: Wowiee3
+      url: https://github.com/Wowiee3
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 50
+    categories:
+    - crypto
+    - forensics
+    - misc
+    - osint
+    - rev
+    - web
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: SunCTF 2024 challenges and solutions
+      url: https://github.com/Wowiee3/SunwayCTF-challs
+      type: other
+      accessed: '2026-12-13'
+    notes: README states SunCTF 2024 was hosted by Sunway Cyber Security Club, and the archive edition metadata cites this repository as the official challenge repository. The repository is on an individual account; confirm that the owner is a CSC challenge author/organizer before treating it as an official organizer release.
+  - schema_version: "1.0"
+    id: jbremer-hitbkul
+    name: HITB KUL CTF 2012 challenge sources
+    source:
+      type: github
+      url: https://github.com/jbremer/hitbkul
+      owner: jbremer
+      repository: hitbkul
+      branch: master
+      commit: 0dc095e5e92ce58646676d4a011bdf4bfd75d324
+      path: null
+    competition_id: hitb
+    edition_year: 2012
+    round_id: main
+    maintainer:
+      type: person
+      name: jbremer
+      url: https://github.com/jbremer
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    challenge_count: 3
+    categories:
+    - uncategorized
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: HITB KUL CTF 2012 challenge sources
+      url: https://github.com/jbremer/hitbkul
+      type: other
+      accessed: '2026-12-13'
+    notes: Individual repository containing HITB KUL CTF 2012 challenge sources. Release authority and organizer affiliation are not established.
+  - schema_version: "1.0"
+    id: y3dips-hitb2013kul
+    name: HITB KUL CTF 2013 challenge files
+    source:
+      type: github
+      url: https://github.com/y3dips/hitb2013kul
+      owner: y3dips
+      repository: hitb2013kul
+      branch: master
+      commit: 888d22ae458edef44395f29684c4217f1683e3da
+      path: null
+    competition_id: hitb
+    edition_year: 2013
+    round_id: main
+    maintainer:
+      type: unknown
+      name: y3dips
+      url: https://github.com/y3dips
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    challenge_count: 7
+    categories:
+    - uncategorized
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: HITB KUL CTF 2013 challenge files
+      url: https://github.com/y3dips/hitb2013kul
+      type: other
+      accessed: '2026-12-13'
+    notes: Repository of HITB KUL CTF 2013 daemon, challenge, and bonus-challenge files. The maintainer's organizer affiliation is not established.
+  - schema_version: "1.0"
+    id: y3dips-hitb2014ctf
+    name: HITB KUL CTF 2014 challenge files
+    source:
+      type: github
+      url: https://github.com/y3dips/HITB2014CTF
+      owner: y3dips
+      repository: HITB2014CTF
+      branch: master
+      commit: bcc340daf815562c93a554a84e49b7752cab0b2e
+      path: null
+    competition_id: hitb
+    edition_year: 2014
+    round_id: main
+    maintainer:
+      type: unknown
+      name: y3dips
+      url: https://github.com/y3dips
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    challenge_count: 11
+    categories:
+    - uncategorized
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: HITB KUL CTF 2014 challenge files
+      url: https://github.com/y3dips/HITB2014CTF
+      type: other
+      accessed: '2026-12-13'
+    notes: Repository of HITB KUL CTF 2014 challenge files. The maintainer's organizer affiliation is not established.
+  - schema_version: "1.0"
+    id: fpandas-boh-2021
+    name: BOH 2021 reverse-engineering challenges
+    source:
+      type: github
+      url: https://github.com/FPandas/BOH-2021
+      owner: FPandas
+      repository: BOH-2021
+      branch: main
+      commit: b01b3419fad91c8c92c92da233be4bc4beaa855e
+      path: null
+    competition_id: apu-battle-of-hackers
+    edition_year: 2021
+    round_id: main
+    maintainer:
+      type: person
+      name: FPandas
+      url: https://github.com/FPandas
+    access:
+      visibility: public
+      access_date: '2026-12-13'
+    content_types:
+    - challenge_source
+    - writeup
+    challenge_count: 6
+    categories:
+    - rev
+    verification:
+      status: verified
+      last_checked: '2026-12-13'
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+    - title: BOH 2021 reverse-engineering challenges
+      url: https://github.com/FPandas/BOH-2021
+      type: other
+      accessed: '2026-12-13'
+    notes: Individual challenge-author release for APU BOH 2021. Contains six password-protected ZIPs, Chall.txt, and a writeup PDF. Release authority should be confirmed with the APU organizers.

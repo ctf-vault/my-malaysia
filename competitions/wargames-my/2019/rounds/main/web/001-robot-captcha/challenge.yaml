@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: wargames-my-2019-main-web-001
+name: ROBOT-CAPTCHA
+slug: 001-robot-captcha
+original_name: null
+competition_id: wargames-my
+edition_year: 2019
+division_id: null
+round_id: main
+category: web
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2019
+  commit: 3859227df225ec877d2388e18c101c634f8b5c29
+  original_path: source/ROBOT-CAPTCHA
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The repository does not state the event category; the challenge is a PHP web service with a captcha, so it is classified as web. The upstream tree contains only deployment and internal author material because the challenge was played against a hosted server.

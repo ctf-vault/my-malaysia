@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-pwn-001
+name: anon
+slug: 001-anon
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: "A symphony of broken memories echoes through the heap...\n\nYou've discovered an advanced note management system that stores your secrets. \nBut something feels... fragmented. Can you orchestrate the perfect exploit \nto reveal what's hidden in the chorus?\n\nThe binary includes multiple protections:\n- Stack canaries\n- Safe unlink checks  \n- Checksum validation\n- Entropy-based randomization\n\nDownload the binary and pwn it locally on your machine."
+difficulty:
+  value: hard
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: REUN10N CTF 2025/pwn/anon - pwn - hard
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: Difficulty is recorded as hard in the upstream directory name. The author is not stated in challenge.md. Requirements (Linux x86-64, Kali VM recommended, no remote server) are in the upstream question text.

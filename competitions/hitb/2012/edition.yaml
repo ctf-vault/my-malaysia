@@ -10,11 +10,15 @@ dates:
   end: '2012-10-11'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 3
 references:
 - title: HITBSecConf2012 Kuala Lumpur CTF page
   url: https://archive.conference.hitb.org/hitbsecconf2012kul/event/capture-the-flag/index.html
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/jbremer/hitbkul
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Challenge materials imported from jbremer/hitbkul at commit 0dc095e5e92ce58646676d4a011bdf4bfd75d324. The repository is an individual release, not an official HITB organizer repository. No category metadata is provided, so challenges are recorded under uncategorized. No licence declared; redistribution status unknown.

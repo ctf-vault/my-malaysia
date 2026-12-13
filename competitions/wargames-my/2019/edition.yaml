@@ -6,15 +6,19 @@ name: Wargames.MY 2019
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2019-12-14'
+  end: '2019-12-15'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 2
 references:
 - title: Wargames.MY 2019 site
   url: https://wargames.my/2019/
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/WargamesMY/2019
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Only two challenge source trees were published in the official Wargames.MY 2019 repository at commit 3859227df225ec877d2388e18c101c634f8b5c29; the edition had many more challenges, so this is a partial release. The repository does not label event categories for these trees; archive categories were inferred from the challenge mechanics and original_category is null. The edition dates were taken from the repository README. Participant writeups bundled under writeups/ were not imported. No licence declared; redistribution status unknown.

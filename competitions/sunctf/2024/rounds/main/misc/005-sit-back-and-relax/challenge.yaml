@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: sunctf-2024-main-misc-005
+name: Sit Back and Relax
+slug: 005-sit-back-and-relax
+original_name: null
+competition_id: sunctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: misc
+original_category: Misc
+description: Feeling tired after all those challenges? Take a break and have some coffee! Request the server to brew some coffee, probably it will dispense you the flag.
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: wolfishLamb
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Wowiee3/SunwayCTF-challs
+  commit: b2f51e36d2ad57480ee46929707b246adb4f4061
+  original_path: misc_sit-back-and-relax
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

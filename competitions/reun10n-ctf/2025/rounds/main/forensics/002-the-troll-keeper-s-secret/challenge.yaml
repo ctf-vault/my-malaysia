@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-forensics-002
+name: The Troll Keeper's Secret
+slug: 002-the-troll-keeper-s-secret
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensic
+description: Player will receive a log of sqli,XXS,SSTI and a few noises. The correct directory will be found if you spot successful sqli attempt. The directory details will be scattered throughout the log by letters (refer image attached)
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: REUN10N CTF 2025/forensic/TCP - Forensic
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

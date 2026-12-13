@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: hitb-2012-main-uncategorized-002
+name: ssexy
+slug: 002-ssexy
+original_name: null
+competition_id: hitb
+edition_year: 2012
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/jbremer/hitbkul
+  commit: 0dc095e5e92ce58646676d4a011bdf4bfd75d324
+  original_path: ssexy
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream repository publishes only the challenge source and Makefile, with no category or description metadata.

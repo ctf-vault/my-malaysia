@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: wargames-my-2018-main-stego-001
+name: 1.docx
+slug: 001-1-docx
+original_name: null
+competition_id: wargames-my
+edition_year: 2018
+division_id: null
+round_id: main
+category: stego
+original_category: steganography
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2018
+  commit: 83169c0171793da3bf744c0ab87cad499862f7dc
+  original_path: challenge/misc/1
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream README labels the category steganography and gives no description; the archive maps it to stego.

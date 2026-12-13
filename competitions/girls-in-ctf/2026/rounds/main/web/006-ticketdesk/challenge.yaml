@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-web-006
+name: TicketDesk
+slug: 006-ticketdesk
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: TicketDesk is our internal bug tracker. Someone pasted the admin password into a ticket last month and nobody has rotated it. The flag is only visible to administrators, so can you dig it out?
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: Jerit3787
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Web/TicketDesk
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The description is taken from the player-facing challenge config in original/challenge.yml.

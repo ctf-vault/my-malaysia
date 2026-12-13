@@ -10,11 +10,11 @@ dates:
   end: null
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 50
 references:
 - title: SUNCTF 2024 challenge repository
   url: https://github.com/Wowiee3/SunwayCTF-challs
   type: official_repository
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+challenge_materials_imported: true
+notes: Challenge materials imported from Wowiee3/SunwayCTF-challs at commit b2f51e36d2ad57480ee46929707b246adb4f4061. The repository README names Sunway Cyber Security Club (CSC) and the archive's edition metadata already cites this repository as the official challenge repository, but the account is an individual one; confirm the owner's organiser/author role. Per-challenge READMEs contain flags and solutions, which were copied only as original material. No licence declared; redistribution status unknown.

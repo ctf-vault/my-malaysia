@@ -10,11 +10,15 @@ dates:
   end: '2022-12-20'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 36
 references:
 - title: iHack 2022 and Siber Siaga 2022 announcement (UiTM News)
   url: https://news.uitm.edu.my/2022/12/understand-the-importance-of-cybersecurity-by-participating-in-ihack-2022-and-siber-siaga-2022/
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/netbytesec/UiTM-iHack2022-Qualification
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Qualification challenge materials imported from netbytesec/UiTM-iHack2022-Qualification at commit f0fa0ffb8743ffd889f6797eacdb8ffc966f7024. The repository belongs to netbytesec, a supporting organisation that ran the challenge infrastructure, not the UiTM event owner; release authority should be confirmed. Category-level solution notes are in the upstream tree but were not copied into the per-challenge original/ folders. The Memory Forensics question set is recorded as one challenge entity because the memory image is external. No licence declared; redistribution status unknown.

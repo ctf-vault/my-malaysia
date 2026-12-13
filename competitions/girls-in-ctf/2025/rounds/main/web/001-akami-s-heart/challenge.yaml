@@ -1,0 +1,56 @@
+schema_version: '1.0'
+id: girls-in-ctf-2025-main-web-001
+name: Akami's Heart
+slug: 001-akami-s-heart
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: 'Something happened to Akami. She keeps the story deep in her heart. No one knows. It feels like a memory when Mehta also had this situation before back in 2014. It might similar to what Akami is feeling right now, but not as overflown as what Mehta felt.
+  Akami dedicates this web to her feeling.'
+
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors:
+- name: yappare
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: web/Akami's Heart
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream README is an author writeup rather than a challenge description, so no description is recorded. The upstream challenge config names the challenge "Akami's fragile heart"; the archive follows the upstream README heading.

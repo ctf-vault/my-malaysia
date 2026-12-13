@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: wargames-my-2018-main-misc-004
+name: You Math Bro?
+slug: 004-you-math-bro
+original_name: null
+competition_id: wargames-my
+edition_year: 2018
+division_id: null
+round_id: main
+category: misc
+original_category: Misc
+description: 'Welcome to math class!
+  To participate please connect to
+  IP: 206.189.93.101
+  Port: 4343'
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2018
+  commit: 83169c0171793da3bf744c0ab87cad499862f7dc
+  original_path: challenge/misc/You Math Bro
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

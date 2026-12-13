@@ -10,7 +10,7 @@ dates:
   end: '2021-11-07'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 6
 references:
 - title: APU Battle of Hackers 2021 report
   url: https://apu.edu.my/news/apu-battle-hackers-2021-champion-and-3-teams-top-10
@@ -20,5 +20,9 @@ references:
   url: https://www.instagram.com/p/CUzois9vKSD/
   type: other
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/FPandas/BOH-2021
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Reverse-engineering challenge materials imported from FPandas/BOH-2021 at commit b01b3419fad91c8c92c92da233be4bc4beaa855e. The repository is the challenge author's release, not an official APU organizer repository. The six password-protected ZIPs were re-packed without encryption; see each challenge's preservation metadata. Chall.txt contains all six flags, which were not copied into metadata. No licence declared; redistribution status unknown.

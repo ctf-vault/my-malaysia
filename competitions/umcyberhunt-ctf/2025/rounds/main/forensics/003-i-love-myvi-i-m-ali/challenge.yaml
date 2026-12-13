@@ -1,0 +1,57 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025-main-forensics-003
+name: I love Myvi. I'm Ali
+slug: 003-i-love-myvi-i-m-ali
+original_name: null
+competition_id: umcyberhunt-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensics
+description: 'Ali is that kind of guy, drives a Perodua Myvi, double parks in front of KK8, and thinks he''s untouchable. One thing he loves more than teh tarik? His Myvi.
+  Recently, Ali zipped up some secret files and password-protected them. Unfortunately for him (and lucky for you), he used his car plate number as the password.
+  Can you crack his legendary Myvi vault and uncover what he’s hiding?'
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: Eunice
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+  original_path: forensics_I_love_Myvi_I'm_Ali
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The description is taken from the player-facing challenge config in original/Challenge.yml; the upstream config stores it as a mis-quoted scalar.

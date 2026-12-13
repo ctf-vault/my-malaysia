@@ -1,0 +1,53 @@
+schema_version: '1.0'
+id: apu-battle-of-hackers-2021-main-rev-004
+name: A friend in need
+slug: 004-a-friend-in-need
+original_name: null
+competition_id: apu-battle-of-hackers
+edition_year: 2021
+division_id: null
+round_id: main
+category: rev
+original_category: Reverse Engineering
+description: Lucky you!!! You have such a good friend that will give you the flag for free.... or is it?
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/FPandas/BOH-2021
+  commit: b01b3419fad91c8c92c92da233be4bc4beaa855e
+  original_path: A_friend_in_need.zip
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: true
+  modifications:
+  - path: A_friend_in_need.zip
+    reason: Re-packed without the original ZIP password; member names and contents are unchanged.
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream release is a password-protected ZIP. It was repacked without encryption for preservation access; contents and filenames are unchanged. Chall.txt and the writeup PDF are not copied because the former contains the event flags and ZIP password; see the edition notes.

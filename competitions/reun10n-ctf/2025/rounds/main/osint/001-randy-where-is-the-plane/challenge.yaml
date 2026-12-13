@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-osint-001
+name: Randy, where is the plane ???
+slug: 001-randy-where-is-the-plane
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: osint
+original_category: osint
+description: "Randy is hiding a vintage military plane somewhere, need your help to find where is the plane stored at. Submit the place location with Google Plus Code, without the states and country name, and along with flag format. \nFor example:\nGoogle Malaysia Office's Plus Code is (4MMM+GV), without the states and country name "
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: '0x251e'
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: 'REUN10N CTF 2025/osint/0x251e - osint - randy where is the plane '
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream description ends with an example flag in the event flag format; that example line is not reproduced in the metadata.

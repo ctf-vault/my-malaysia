@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025-main-forensics-002
+name: 'DNS: Do Not Sleep'
+slug: 002-dns-do-not-sleep
+original_name: null
+competition_id: umcyberhunt-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensics
+description: 'Ali fell asleep again during NTF lecture, but you better stay alert,there’s a hidden flag in the DNS traffic. Don’t snooze on it!"
+  value: 200
+  type: standard
+  # The extra field provides additional fields for data during the install/sync commands/
+  # Fields in extra can be used to supply additional information for other challenge types
+  # For example the follow extra field is for dynamic challenges. To use these following
+  # extra fields, set the type to'
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: Eunice
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+  original_path: forensics_DNS_Do_Not_Sleep
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The description is taken from the player-facing challenge config in original/Challenge.yml; the upstream config stores it as a mis-quoted scalar.

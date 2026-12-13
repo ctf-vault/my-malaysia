@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: wargames-my-2018-main-web-001
+name: AumWAF 2.0
+slug: 001-aumwaf-2-0
+original_name: null
+competition_id: wargames-my
+edition_year: 2018
+division_id: null
+round_id: main
+category: web
+original_category: Web
+description: "AumWAF is back! with a new detection engine and a bug bounty program.  \nlink: [http://waf2.wargames.my](http://waf2.wargames.my)\n\n```php\n    preg_match('/[\\/\\\\\\\\]/', $input) ||\n    preg_match('/(and|or|null|not)/i', $input) ||\n    preg_match('/(\\||=|&|!|>|<)/', $input) ||\n    preg_match('/(union|select|from|where)/i', $input) ||\n    preg_match('/(group|order|group_concat|concat|having|limit)/i', $input) ||\n    preg_match('/(if|like|substr|substring|mid)/i', $input) ||\n    preg_match('/(into|file|case)/i', $input) ||\n    preg_match('/(--|#|\\/\\*)/', $input) ||\n    preg_match('/%[0-9a-fA-F]{2}/', $input) ||\n    preg_match('/\\s+/', $input) ||\n    preg_match('/(\\'|\")/', $input)\n```"
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2018
+  commit: 83169c0171793da3bf744c0ab87cad499862f7dc
+  original_path: challenge/web/aumwaf2
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

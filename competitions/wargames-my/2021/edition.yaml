@@ -6,15 +6,19 @@ name: Wargames.MY 2021
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2021-12-10'
+  end: '2021-12-11'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 1
 references:
 - title: Wargames.MY 2021 site
   url: https://wargames.my/2021/
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/WargamesMY/2021
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Only one source artifact was published in the official Wargames.MY 2021 repository at commit 0f2c9c80b1599dfdcba0e69af662375aac54d580; the release is partial. Bundled writeups and scoreboard images were not imported. The edition dates were taken from the repository README. No licence declared; redistribution status unknown.

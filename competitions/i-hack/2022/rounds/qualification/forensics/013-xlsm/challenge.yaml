@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: i-hack-2022-qualification-forensics-013
+name: XLSM
+slug: 013-xlsm
+original_name: null
+competition_id: i-hack
+edition_year: 2022
+division_id: null
+round_id: qualification
+category: forensics
+original_category: Malware Analysis
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/netbytesec/UiTM-iHack2022-Qualification
+  commit: f0fa0ffb8743ffd889f6797eacdb8ffc966f7024
+  original_path: Malware Analysis/XLSM
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The ZIP attachment is intentionally password-protected with 'infected' as a malware-analysis safety measure; it was preserved as-is.

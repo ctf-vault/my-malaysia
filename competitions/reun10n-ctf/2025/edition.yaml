@@ -10,11 +10,15 @@ dates:
   end: '2025-12-28'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 21
 references:
 - title: RE:UN10N CTF 2025 recap
   url: https://reun10n.my/rectf/2025
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/rehackxyz/REUN10N
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Challenge materials imported from rehackxyz/REUN10N at commit 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24, scoped to the 'REUN10N CTF 2025/' directory. The repository also contains unrelated CTF writeups and event-site assets, which were not imported. No licence declared; redistribution status unknown.

@@ -13,6 +13,14 @@ The archive aims to preserve challenge distributions as they were provided by th
 - Exclude repository metadata (`.git/`), caches, virtual environments, editor settings, and unrelated generated output unless they are intentionally part of the challenge.
 - Preserve relevant license and notice files at their original applicable scope.
 
+## Solver material
+
+Author solvers and exploits are archived outside the distribution, under `solvers/competitions/<competition-id>/<year>/[divisions/<division-id>/]rounds/<round-id>/<category>/<slug>/`, keeping the path the file had under `original/`. Solver material is a directory named `solver`, `solvers`, `solve`, `solution`, or `solutions` (with its contents), and a file named as a solver script (`solve.*`, `solver.*`, `solv.*`, `sol.*`, `exploit.*`, `solver_*`, `solve_*`, `exploit_*`) outside such a directory.
+
+- Do not edit the remaining files to retarget links to moved material.
+- Do not record the move in `challenge.yaml`, including `preservation.omissions`, and leave `preservation.modified` false. Remove any checksum entry for a moved path.
+- A file with a solver-like name that belongs to the distribution (a screenshot such as `docs/sol.png`, a challenge binary named `solve`) stays in `original/`; explain the exception in the challenge `notes`.
+
 ## Outer paths
 
 The archive may normalize the outer directory names (competition, edition, division, round, category, and challenge folder) for consistency. Original challenge names and original category labels must remain in metadata.

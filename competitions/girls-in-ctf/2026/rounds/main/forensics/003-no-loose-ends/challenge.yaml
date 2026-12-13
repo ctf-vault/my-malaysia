@@ -1,0 +1,57 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-forensics-003
+name: No Loose Ends
+slug: 003-no-loose-ends
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensic
+description: 'A workstation inside the Finance department triggered a high-severity security alert shortly after suspicious activity was detected. By the time the incident response team arrived, the suspected payload had already been quarantined and removed from the system.
+  No weapon. No loot. No obvious evidence.
+  But every good heist leaves something behind.
+  Investigators managed to preserve network traffic from the affected environment. Reconstruct what happened, identify the quarantined artifact, and follow its digital fingerprint.
+  The file may be gone.
+  Its trail is not.'
+
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Forensic/No Loose Ends
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

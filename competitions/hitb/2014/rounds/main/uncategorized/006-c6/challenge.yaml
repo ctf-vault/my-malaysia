@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: hitb-2014-main-uncategorized-006
+name: c6
+slug: 006-c6
+original_name: null
+competition_id: hitb
+edition_year: 2014
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/y3dips/HITB2014CTF
+  commit: bcc340daf815562c93a554a84e49b7752cab0b2e
+  original_path: c6
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: Flat challenge file from the HITB 2014 KUL repository. The repository provides no category or description metadata for the individual files.

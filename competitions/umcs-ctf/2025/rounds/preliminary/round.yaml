@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: preliminary
+competition_id: umcs-ctf
+edition_year: 2025
+division_id: null
+name: Preliminary
+original_name: Preliminary
+sequence: 1
+type: preliminary
+delivery: online
+description: null
+dates:
+  start: '2025-05-17'
+  end: '2025-05-18'
+statistics:
+  challenge_count: 4
+  participant_count: null
+references:
+- title: Challenge materials repository
+  url: https://github.com/umcybersec/umcs_preliminary
+  type: official_repository
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

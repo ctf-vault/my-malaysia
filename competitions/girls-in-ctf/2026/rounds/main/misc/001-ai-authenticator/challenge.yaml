@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-misc-001
+name: AI Authenticator
+slug: 001-ai-authenticator
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: misc
+original_category: Misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Misc/AI Authenticator
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The large ai_docker.zip (~276MB) is not included upstream; see DONT_UPLOAD/ARTIFACT_NOT_INCLUDED.md in original/. The private author writeup is included in the upstream tree.

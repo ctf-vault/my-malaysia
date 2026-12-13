@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-crypto-005
+name: Collision Resistant
+slug: 005-collision-resistant
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: crypto
+original_category: Crypto
+description: Someone in my class designed a collision-resistant hash function. He bet that no one can break his hash function. Prove him wrong.
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Crypto/Collision Resistant
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The challenge README heading calls it 'Collision Resistant Hash Function'; the archive name follows the 2026 archive index.

@@ -1,0 +1,53 @@
+schema_version: '1.0'
+id: wargames-my-2018-main-crypto-001
+name: aes-ecb-magic
+slug: 001-aes-ecb-magic
+original_name: null
+competition_id: wargames-my
+edition_year: 2018
+division_id: null
+round_id: main
+category: crypto
+original_category: Cryptography
+description: 'Send some input to the server, and we will encrypt your input with AES-ECB 128-bit mode!
+  Secure, right1?!??'
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2018
+  commit: 83169c0171793da3bf744c0ab87cad499862f7dc
+  original_path: challenge/cryptography/aes-ecb-magic
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

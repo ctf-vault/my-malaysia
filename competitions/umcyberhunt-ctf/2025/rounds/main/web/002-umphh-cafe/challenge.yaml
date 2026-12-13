@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025-main-web-002
+name: Umphh Cafe
+slug: 002-umphh-cafe
+original_name: null
+competition_id: umcyberhunt-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: Web Exploitation
+description: null
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+  original_path: web_umph_cafe
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream README shows the description as an image and states no author, so description and authors are null. Difficulty is taken from the README badge.

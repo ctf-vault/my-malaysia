@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: wargames-my-2018-main-rev-001
+name: Just Valid It!
+slug: 001-just-valid-it
+original_name: null
+competition_id: wargames-my
+edition_year: 2018
+division_id: null
+round_id: main
+category: rev
+original_category: Reversing
+description: Get the flag, source code is your guide.
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2018
+  commit: 83169c0171793da3bf744c0ab87cad499862f7dc
+  original_path: challenge/reversing/Just Valid It!
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

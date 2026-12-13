@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-web-005
+name: Switchboard
+slug: 005-switchboard
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: web
+original_category: WEB
+description: VoIPManager Pro is an enterprise PBX management platform used by thousands of businesses. A disgruntled former employee claims they left sensitive voicemail recordings and call logs somewhere in the system. Can you recover the confidential data before it gets patched?
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: Jerit3787
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Web/Switchboard
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The description is taken from the player-facing challenge config in original/challenge.yml.

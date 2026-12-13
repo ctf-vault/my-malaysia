@@ -1,0 +1,56 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-misc-001
+name: Gemichan
+slug: 001-gemichan
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: misc
+original_category: Misc
+description: 'Hmph
+  Note: To participate in this challenge, you will need a Google API Token. Please generate one and paste it here. If you''re unsure how to create it, simply visit this link https://aistudio.google.com/api-keys. You must provide your own API key, but rest assured, your key is not logged or stored on our end.'
+
+difficulty:
+  value: easy
+  source: organizer
+
+tags: []
+authors:
+- name: roxasz
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: REUN10N CTF 2025/misc/roxasz - Misc - Gemichan
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: A prompt-injection challenge against a tsundere AI character. The upstream README heading erroneously reads 'virtue'; the challenge name comes from the directory and body text.

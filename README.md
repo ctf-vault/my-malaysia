@@ -26,6 +26,7 @@ An international competition hosted in Malaysia is not automatically in scope if
 
 ```text
 competitions/  Competition metadata and challenge archives
+solvers/       Author solver material, mirroring the competitions/ paths
 archives/      External archive source references
 schemas/       JSON Schema definitions
 templates/     Metadata templates
@@ -57,6 +58,8 @@ competitions/<competition-id>/
 
 `slug` is the challenge directory name, such as `001-baby-shark`. When an edition has actual divisions, store `divisions/<division-id>/division.yaml` and use `divisions/<division-id>/rounds/` instead of `rounds/` directly under the edition. Do not create an artificial `general`, `open`, or `default` division.
 
+Author solver material is kept out of `original/` and mirrored under `solvers/competitions/.../<slug>/` at the path it had inside `original/`. Do not edit original files to retarget links to moved solvers.
+
 See [docs/data-model.md](docs/data-model.md) and [docs/naming-convention.md](docs/naming-convention.md).
 
 ## Preservation Principles
@@ -64,7 +67,7 @@ See [docs/data-model.md](docs/data-model.md) and [docs/naming-convention.md](doc
 1. Preserve original challenge files and their internal directory structure.
 2. Normalize only the archive's outer directory names.
 3. Retain original challenge names, category labels, filenames, and source provenance in metadata where known.
-4. Do not modify upstream challenge files during archival.
+4. Do not modify upstream challenge files during archival. Author solvers are relocated to `solvers/`, never edited.
 5. Record licensing, attribution, and redistribution status per challenge.
 6. Do not assume that public availability means permission to redistribute.
 7. Keep this archive independent from any platform-specific challenge format.

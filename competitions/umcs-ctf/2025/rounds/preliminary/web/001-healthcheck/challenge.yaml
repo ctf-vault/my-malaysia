@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: umcs-ctf-2025-preliminary-web-001
+name: Healthcheck
+slug: 001-healthcheck
+original_name: null
+competition_id: umcs-ctf
+edition_year: 2025
+division_id: null
+round_id: preliminary
+category: web
+original_category: Web Exploitation
+description: Hey, I left my hopes_and_dreams on this server... Can you help get it for me? I believe you can just grab it from the lobby.
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/umcybersec/umcs_preliminary
+  commit: 7d05a42a442a8c9455a03657ecab864a44dcb3e3
+  original_path: web-healthcheck
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

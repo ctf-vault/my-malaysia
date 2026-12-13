@@ -10,11 +10,15 @@ dates:
   end: null
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 27
 references:
 - title: Girls in CTF 2026 page
   url: https://girls-in-ctf.site/2026
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/rehackxyz/GirlsInCTF
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Challenge materials imported from rehackxyz/GirlsInCTF at commit 28dd60ee4d05a7913adef42ac23f93efd5f65e0c, scoped to the 2026/ directory. 2026/README.md describes it as the official challenge archive for Girl in CTF 2026. Two large artifacts are not present upstream. No licence declared; redistribution status unknown.

@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: hitb-2013-main-uncategorized-002
+name: d2
+slug: 002-d2
+original_name: null
+competition_id: hitb
+edition_year: 2013
+division_id: null
+round_id: main
+category: uncategorized
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/y3dips/hitb2013kul
+  commit: 888d22ae458edef44395f29684c4217f1683e3da
+  original_path: d2
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: Flat challenge file from the HITB 2013 KUL repository. The repository README describes the set as daemon, challenge, and bonus-challenge files but does not map each filename to a category or description.

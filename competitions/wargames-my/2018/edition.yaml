@@ -6,15 +6,19 @@ name: Wargames.MY 2018
 status: completed
 verification: corroborated
 dates:
-  start: null
-  end: null
+  start: '2018-12-08'
+  end: '2018-12-08'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 15
 references:
 - title: Wargames.MY 2018 site (archived)
   url: https://web.archive.org/web/20190716065522/https://2018.wargames.my/
   type: third_party_archive
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/WargamesMY/2018
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Challenge materials imported from the official Wargames.MY 2018 repository at commit 83169c0171793da3bf744c0ab87cad499862f7dc. The repository also bundles participant writeups under writeup/, which were not imported as challenge material. The edition dates were taken from the repository README. No licence declared; redistribution status unknown.

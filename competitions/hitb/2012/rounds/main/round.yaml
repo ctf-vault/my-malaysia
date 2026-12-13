@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: hitb
+edition_year: 2012
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2012-10-10'
+  end: '2012-10-11'
+statistics:
+  challenge_count: 3
+  participant_count: null
+references:
+- title: Challenge materials repository
+  url: https://github.com/jbremer/hitbkul
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

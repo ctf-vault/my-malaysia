@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: wargames-my-2020-main-web-001
+name: Jika Kau Fikirkan Kau Boleh
+slug: 001-jika-kau-fikirkan-kau-boleh
+original_name: null
+competition_id: wargames-my
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: Web
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2020
+  commit: e0e775fe655535209d5e98ac52237a16ab3e2fe2
+  original_path: source/WEB/Jika Kau Fikirkan Kau Boleh
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The source tree is filed under WEB. Only the Docker deployment tree is published as source; the challenge was played against a hosted server.

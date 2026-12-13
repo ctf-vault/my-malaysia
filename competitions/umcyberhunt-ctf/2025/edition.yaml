@@ -10,11 +10,18 @@ dates:
   end: '2025-04-22'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 16
 references:
 - title: GDG on Campus UM UMCyberHunt event page
   url: https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-umcyberhunt-capture-the-flag/
   type: organizer_announcement
   accessed: '2026-12-12'
-challenge_materials_imported: false
-notes: Ran from 21 April 2025 (9:00 a.m.) to 22 April 2025 (11:59 p.m.) on the CTFd platform. Eligibility was restricted to Universiti Malaya undergraduates.
+- title: Challenge materials repository
+  url: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: |-
+  Ran from 21 April 2025 (9:00 a.m.) to 22 April 2025 (11:59 p.m.) on the CTFd platform. Eligibility was restricted to Universiti Malaya undergraduates.
+
+  Challenge materials imported from GDGoCUM/CyberhuntCTF_2025 at commit 6fcba0b11c446e54d4f5064aa1104a7489d77a34. The README calls the repository the official archive of the first internal CyberHunt event. This is Universiti Malaya's UMCyberHunt, not the UTAR CyberHunt competition. No licence declared; redistribution status unknown.

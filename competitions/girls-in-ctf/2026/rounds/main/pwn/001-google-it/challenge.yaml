@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-pwn-001
+name: Google It
+slug: 001-google-it
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: pwn
+original_category: PWN
+description: 'Testing 150.0.7871.46, it is blackbox? (not really ...
+  nc <host> <port>
+  Protocol: send the decimal byte length, then exactly that many raw HTML bytes.'
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/PWN/Google It
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream challenge.txt prefaces the text with a 'Google it // Pwn' title line and includes Chrome build arguments; only the player-facing description is recorded.

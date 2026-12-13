@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: wargames-my-2021-main-misc-001
+name: Sorok
+slug: 001-sorok
+original_name: null
+competition_id: wargames-my
+edition_year: 2021
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/WargamesMY/2021
+  commit: 0f2c9c80b1599dfdcba0e69af662375aac54d580
+  original_path: source/sorok.html
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: Only the single HTML artifact was published as source. The name is taken from the file and the bundled author writeup, which also states the challenge was in the misc section. The writeup explains how JavaScript is hidden with Unicode tricks but is not the challenge description, so description is null.

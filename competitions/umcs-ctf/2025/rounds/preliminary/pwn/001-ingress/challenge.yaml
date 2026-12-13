@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: umcs-ctf-2025-preliminary-pwn-001
+name: Ingress
+slug: 001-ingress
+original_name: null
+competition_id: umcs-ctf
+edition_year: 2025
+division_id: null
+round_id: preliminary
+category: pwn
+original_category: Binary Exploitation
+description: shellcode
+difficulty:
+  value: Medium
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/umcybersec/umcs_preliminary
+  commit: 7d05a42a442a8c9455a03657ecab864a44dcb3e3
+  original_path: pwn-babysc
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

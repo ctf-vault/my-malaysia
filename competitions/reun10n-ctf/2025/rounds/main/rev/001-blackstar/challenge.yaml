@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-rev-001
+name: BlackStar
+slug: 001-blackstar
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: rev
+original_category: RE
+description: In the void between light and shadow, a star collapses upon itself, consuming its own brilliance, leaving only darkness. What secrets does it hide within?
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: '0x251e'
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: REUN10N CTF 2025/reverse-engineering/0x251e - RE - blackStar
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

@@ -1,0 +1,49 @@
+schema_version: '1.0'
+id: sunctf-2024-main-forensics-004
+name: Graduation Letter
+slug: 004-graduation-letter
+original_name: null
+competition_id: sunctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensics
+description: Hope my friend can see this letter so that he knows I am graduating next month.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: warlocksmurf
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Wowiee3/SunwayCTF-challs
+  commit: b2f51e36d2ad57480ee46929707b246adb4f4061
+  original_path: forensics_graduation-letter
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: |-
+  The upstream docs/ folder (solutions) is published separately from the player-facing attachments/ tree, so docs/sol.png is retained in original/ as that release material. The unrelated script docs/solve.py is an author solver, not distribution material, so it is not part of original/.

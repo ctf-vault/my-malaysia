@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-rev-005
+name: Missy Dating App
+slug: 005-missy-dating-app
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: rev
+original_category: RE
+description: Someone said that the developer accidentally left an important production file in before launching. Can you find it for me?
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: 171k
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/RE/Missy - Dating App
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null

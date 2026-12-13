@@ -13,7 +13,7 @@ dates:
   start: '2025-04-21'
   end: '2025-04-22'
 statistics:
-  challenge_count: null
+  challenge_count: 16
   participant_count: null
 references:
 - title: GDG on Campus UM UMCyberHunt event page

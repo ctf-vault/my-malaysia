@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: hitb
+edition_year: 2013
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2013-10-14'
+  end: '2013-10-15'
+statistics:
+  challenge_count: 7
+  participant_count: null
+references:
+- title: Challenge materials repository
+  url: https://github.com/y3dips/hitb2013kul
+  type: third_party_archive
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

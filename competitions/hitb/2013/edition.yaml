@@ -10,11 +10,15 @@ dates:
   end: '2013-10-15'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 7
 references:
 - title: HITBSecConf2013 Kuala Lumpur page
   url: https://archive.conference.hitb.org/hitbsecconf2013kul/index.html_p=38.html
   type: official_website
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/y3dips/hitb2013kul
+  type: third_party_archive
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Challenge materials imported from y3dips/hitb2013kul at commit 888d22ae458edef44395f29684c4217f1683e3da. The repository publishes flat challenge files with no per-challenge category metadata, so challenges are recorded under uncategorized. No licence declared; redistribution status unknown.

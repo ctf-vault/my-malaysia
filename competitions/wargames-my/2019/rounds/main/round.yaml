@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: wargames-my
+edition_year: 2019
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2019-12-14'
+  end: '2019-12-15'
+statistics:
+  challenge_count: 2
+  participant_count: null
+references:
+- title: Challenge materials repository
+  url: https://github.com/WargamesMY/2019
+  type: official_repository
+  accessed: '2026-12-13'
+verification: corroborated
+notes: null

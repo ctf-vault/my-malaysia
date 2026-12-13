@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025-main-crypto-003
+name: QS Ranking
+slug: 003-qs-ranking
+original_name: null
+competition_id: umcyberhunt-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: Cryptography
+description: 'As top-ranked QS university students in Malaysia (yes, we''re talking about UM!), you''ve discovered a secret encoded message in the Dean''s office. The note reads:
+  "QS-ranked universities correspond to QS rankings numbers - just like how UM proudly represents Malaysia in the rankings. Decode it before its too late!"
+  The list below are:
+  The University of Western Australia
+  Universidade de São Paulo/Lund University
+  Durham University
+  University of Birmingham
+  The University of Manchester
+  Brown University
+  The University of Manchester
+  The University of Western Australia
+  Universiti Malaya (UM)/The Hong Kong Polytechnic University
+  University of Birmingham
+  National Taiwan University (NTU)
+  The University of Manchester
+  Universiti Malaya (UM)/The Hong Kong Polytechnic University
+  Pennsylvania State University
+  The University of Warwick
+  Brown University
+  Brown University'
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: Sin
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+  original_path: crypto_QSRanking
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream challenge.yml stores the description inside an unterminated double-quoted scalar; the text is reproduced here without the YAML escaping. The description is taken from the player-facing challenge config in original/Challenge.yml; the upstream config stores it as a mis-quoted scalar. The upstream description is a single mis-quoted scalar that spans several lines; the archive records it as plain text.

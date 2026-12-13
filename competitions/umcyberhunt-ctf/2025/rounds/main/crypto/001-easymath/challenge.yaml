@@ -1,0 +1,56 @@
+schema_version: '1.0'
+id: umcyberhunt-ctf-2025-main-crypto-001
+name: EasyMath
+slug: 001-easymath
+original_name: null
+competition_id: umcyberhunt-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: Cryptography
+description: 'The Museum of Digital Antiquities recently acquired a mysterious artifact - a fragment of encoded text discovered in the ruins of an abandoned data center. Our archivists believe it may be part of a larger collection of lost digital relics, but its meaning remains obscured. Try to decode it.
+  SFVOVHtUUllfbTNfVzE3aF8xM2FzRX0='
+
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: Sin
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/GDGoCUM/CyberhuntCTF_2025
+  commit: 6fcba0b11c446e54d4f5064aa1104a7489d77a34
+  original_path: crypto_EasyMath
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream description ends with a base64-encoded flag; that line is not reproduced in the metadata. The description is taken from the player-facing challenge config in original/Challenge.yml; the upstream config stores it as a mis-quoted scalar.

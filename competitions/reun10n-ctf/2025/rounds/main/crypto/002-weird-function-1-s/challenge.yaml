@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-crypto-002
+name: weird-function-1-s
+slug: 002-weird-function-1-s
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: pqc
+description: null
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: REUN10N CTF 2025/pqc/weird-function-1-s
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: Part of a four-part post-quantum cryptography set. The upstream readme.txt only states that the set is offline and ordered by difficulty.

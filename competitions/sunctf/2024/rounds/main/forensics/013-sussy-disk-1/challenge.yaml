@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: sunctf-2024-main-forensics-013
+name: Sussy Disk 1
+slug: 013-sussy-disk-1
+original_name: null
+competition_id: sunctf
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: Forensics
+description: The forensics team recently recovered a disk image from a compromised machine. Your job as an intern is to help uncover what the attacker had done to the compromised machine and what artifacts you can dig up for the final report. After infiltrating the machine, the attacker searched up some suspicious stuff on the Internet, I wonder what was the attacker looking for?
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: warlocksmurf
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Wowiee3/SunwayCTF-challs
+  commit: b2f51e36d2ad57480ee46929707b246adb4f4061
+  original_path: forensics_sussydisk
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: 'Multi-part challenge: the upstream repository released all parts from one directory, so each part is recorded as its own challenge with a copy of the shared release files.'

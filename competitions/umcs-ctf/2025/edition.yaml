@@ -10,7 +10,7 @@ dates:
   end: '2025-05-18'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 4
 references:
 - title: UMCS 2025 site (archived)
   url: https://web.archive.org/web/20250715001952/https://umcybersec.site/
@@ -20,5 +20,9 @@ references:
   url: https://www.apu.edu.my/news/apu-dominates-umcs-ctf-finals-2025-cyber-security-students-swept-all-top-3-awards
   type: other
   accessed: '2026-12-01'
-challenge_materials_imported: false
-notes: null
+- title: Challenge materials repository
+  url: https://github.com/umcybersec/umcs_preliminary
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: Preliminary-round challenge materials imported from umcybersec/umcs_preliminary at commit 7d05a42a442a8c9455a03657ecab864a44dcb3e3. The final-round challenges are not published in this repository. No licence declared; redistribution status unknown.

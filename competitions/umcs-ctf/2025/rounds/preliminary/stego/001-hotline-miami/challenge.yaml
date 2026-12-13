@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: umcs-ctf-2025-preliminary-stego-001
+name: Hotline Miami
+slug: 001-hotline-miami
+original_name: null
+competition_id: umcs-ctf
+edition_year: 2025
+division_id: null
+round_id: preliminary
+category: stego
+original_category: Stegnography
+description: You've intercepted a mysterious floppy disk labelled 50 BLESSINGS, left behind by a shadowy figure in a rooster mask. The disk contains a cryptic image and a garbled audio file. Rumor has it the message reveals the location of a hidden safehouse tied to the 1989 Miami incident. Decrypt the clues before the Russians trace your signal.
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/umcybersec/umcs_preliminary
+  commit: 7d05a42a442a8c9455a03657ecab864a44dcb3e3
+  original_path: stego-Hotline_Miami
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: The upstream README spells the category 'Stegnography'; the original label is preserved.

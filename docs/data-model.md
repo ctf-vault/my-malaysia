@@ -51,6 +51,8 @@ A single challenge and its metadata. Each challenge directory contains:
 
 A metadata-only record should be exceptional and explicitly documented in `notes`; it must not be presented as a complete archived challenge.
 
+Author solver material is not part of the challenge distribution. It is stored under `solvers/` at the mirrored challenge path, for example `solvers/competitions/<competition-id>/<year>/rounds/<round-id>/<category>/<slug>/docs/solve.py` for `original/docs/solve.py`. The mirrored directory holds only that material — no `challenge.yaml` and no copy of `original/` — and the move is not recorded in `challenge.yaml`. See `docs/preservation-policy.md` for what counts as solver material.
+
 Authors are a list of `{name, team}` objects under `authors`. Record an author or team only when the source supports it. `difficulty` is `{value, source}`. `source` is `organizer`, `archive_curator`, or `unknown`. A curator-assigned score must use `archive_curator` and is not an organizer fact. Unknown difficulty is `{value: null, source: unknown}`.
 
 Provenance uses `provenance` (`archive_id`, `source_type`, `repository`, `commit`, `original_path`). Licensing uses `declared_license`, `redistribution` (`permitted`, `prohibited`, or `unknown`), `attribution_required`, `attribution`, and the optional evidence fields `copyright_holder` and `permission_reference`.

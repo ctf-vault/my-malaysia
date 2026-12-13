@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: girls-in-ctf-2026-main-misc-003
+name: Extra Homework for You
+slug: 003-extra-homework-for-you
+original_name: null
+competition_id: girls-in-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: misc
+original_category: Misc
+description: someone cheated on the homework so I made everyone retake it.
+difficulty:
+  value: null
+  source: unknown
+
+tags: []
+authors:
+- name: benkyou
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/GirlsInCTF
+  commit: 28dd60ee4d05a7913adef42ac23f93efd5f65e0c
+  original_path: 2026/Misc/Extra Homework for You
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: A jail / 0day challenge intended to be opened after Escape Homework.

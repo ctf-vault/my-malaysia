@@ -1,0 +1,57 @@
+schema_version: '1.0'
+id: reun10n-ctf-2025-main-web-005
+name: DevOps Dashboard
+slug: 005-devops-dashboard
+original_name: null
+competition_id: reun10n-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: Web
+description: 'TechStart Inc. is a fast-growing startup that just closed their Series A funding round. With investors breathing down their necks, the development team had to rush their internal DevOps dashboard to production before the big demo.
+  Jake, the junior developer, was tasked with deploying the dashboard. In his rush to meet the deadline, he may have cut a few corners on the deployment configuration. The CTO is confident their admin panel is secure since it requires authentication.
+  Your task: As part of a penetration test engagement, you''ve been given access to their DevOps dashboard. Find a way to access the admin panel and retrieve the sensitive API key.'
+
+difficulty:
+  value: Easy
+  source: organizer
+
+tags: []
+authors:
+- name: CTF Admin
+  team: null
+
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/rehackxyz/REUN10N
+  commit: 138ccbfbd7869c4581049fbc8f7f8ebfb98b7f24
+  original_path: REUN10N CTF 2025/web/old_guy - Web - Devops Dashboard
+
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references: []
+verification: corroborated
+notes: null
